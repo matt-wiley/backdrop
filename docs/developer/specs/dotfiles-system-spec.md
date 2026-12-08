@@ -235,7 +235,7 @@ A single POSIX `sh` script, `bin/dotfiles`, with seven commands, each accepting 
 
 - **Package list:** a declarative `packages.toml`, one table per logical tool, mapping each manager to its package name (for example `fd` is `fd-find` on apt, `fd` on brew and pacman). Optional keys:
   - `bin`: the commands that count as installed, any one of them; defaults to the tool's name unless `file` is set (for example `bin = ["fd", "fdfind"]`).
-  - `file`: files that count as installed, any one of them; for tools with no command, such as zsh plugins (for example `file = ["/opt/homebrew/share/x/x.zsh", "/usr/share/x/x.zsh"]`).
+  - `file`: files that count as installed, any one of them; for tools with no command, such as zsh plugins (for example `file = ["/opt/homebrew/share/x/x.zsh", "/usr/local/share/x/x.zsh", "/usr/share/x/x.zsh"]`).
   - Values are a quoted string, `true`/`false`, or an array of quoted strings, which may span lines.
   - `required = true`: `doctor` reports the tool when it is missing.
   - `mise = "SPEC"`: install with `mise use -g SPEC` instead of the package manager; for runtimes, such as `mise = "node@lts"`.
@@ -334,7 +334,7 @@ A trace mode plus a matrix script prove which files load in each shell, and CLI 
 Everything above is implemented except:
 
 - **Caches:** tool init output for starship, zoxide and fzf is not generated or cached; `init` only creates the cache directory.
-- **Interactive layer:** `_df_load_last` lists no plugins yet (the entries in `rc.zsh` are commented out); `rc.bash` and `rc.zsh` have no completion setup beyond `compinit`, prompt or keybinds; the agent-only sections of the rc files are empty, and `install` does not verify `CLAUDECODE`.
+- **Interactive layer:** `rc.bash` and `rc.zsh` have no completion setup beyond `compinit`, prompt or keybinds; the agent-only sections of the rc files are empty, and `install` does not verify `CLAUDECODE`.
 - **Testing:**
   - The matrix asserts layers but not `PATH` entries.
   - Not implemented: the `PATH` duplicate and order assertion, the missing-repo assertion, the `hyperfine` startup budget and its CI thresholds.

@@ -176,6 +176,7 @@ mise = "node@lts"       # installed with `mise use -g`, not the package manager
 [zsh-autosuggestions]
 file = [                # for tools with no command: files that count as installed
   "/opt/homebrew/share/zsh-autosuggestions/zsh-autosuggestions.zsh",
+  "/usr/local/share/zsh-autosuggestions/zsh-autosuggestions.zsh",
   "/usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh",
 ]
 brew = "zsh-autosuggestions"
