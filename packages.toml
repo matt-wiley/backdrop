@@ -78,5 +78,9 @@ apt = "fzf"
 apt = "git"
 brew = "git"
 
+[vim]
+apt = "vim"
+brew = "vim"
+
 [mise]
 brew = "mise"
