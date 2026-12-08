@@ -263,7 +263,7 @@ Plugins live in different places on different systems, so an entry can list seve
 ```zsh
 # zsh/rc.zsh
 _df_load_last=(
-  /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh:/usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+  /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh:/usr/local/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh:/usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 )
 ```
 
